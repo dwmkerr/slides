@@ -108,6 +108,7 @@ If the user explicitly requests another presentation format, use a more suitable
 - Add `data-slides-menu="open"` to `<html>` to start with the menu open, for example on public demos.
 - Add `data-layout="page"` to a slide that scrolls like a web page. `slides check` skips its overflow warning.
 - Do not add a footer with key hints, a slide counter, or navigation buttons. The shared menu and its hint already provide them.
+- Do not use an eyebrow or subheading that only states position, such as "Section 2 of 5", "Part 3" or "Agenda item 4". The counter and the menu already show it. An eyebrow earns its place when it names the topic or sets context the headline does not.
 - Keep headings and leads free of full stops.
 - Use regular hyphens, not em dashes.
 - Keep one central idea per slide and favour whitespace over dense copy.

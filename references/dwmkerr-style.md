@@ -15,7 +15,7 @@ Use this style for personal, technical, and coding-agent decks.
 ## Layouts
 
 - Cover: small terminal eyebrow, large lowercase title, short subhead
-- Content: eyebrow, headline, one supporting block
+- Content: eyebrow, headline, one supporting block. The eyebrow names the topic or path; it never counts slides or sections
 - Two-column: equal columns separated by a fine vertical rule
 - Options: numbered cards with one-sentence trade-offs
 - Timeline: horizontal rule with labelled phases
